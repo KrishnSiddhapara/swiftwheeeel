@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftWheel Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/css/bootstrap-fallback.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row min-vh-100">
+        <aside class="col-lg-2 col-md-3 dashboard-sidebar p-4">
+          <h1 class="h4 text-white mb-4">SwiftWheel</h1>
+          <nav class="nav flex-column gap-2">
+            <a class="nav-link active" href="#">Dashboard</a>
+            <a class="nav-link" href="#">Bike Management</a>
+            <a class="nav-link" href="#">Users</a>
+            <a class="nav-link" href="#">Bookings</a>
+            <a class="nav-link" href="#">Settings</a>
+          </nav>
+        </aside>
+
+        <main class="col-lg-10 col-md-9 py-4 px-3 px-md-4 bg-light">
+          <h2 class="fw-bold mb-4">Admin Dashboard</h2>
+          <div class="row g-3 mb-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <p class="text-muted mb-1">Users</p>
+                  <h3 class="mb-0">4,120</h3>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <p class="text-muted mb-1">Bikes</p>
+                  <h3 class="mb-0">860</h3>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <p class="text-muted mb-1">Revenue</p>
+                  <h3 class="mb-0">$92,400</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm mb-4">
+            <div class="card-body">
+              <h3 class="h5 mb-3">Bike Management</h3>
+              <div class="table-responsive">
+                <table class="table align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>Model</th>
+                      <th>Status</th>
+                      <th>Location</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>#BW101</td>
+                      <td>City Glide</td>
+                      <td><span class="badge text-bg-success">Available</span></td>
+                      <td>Downtown</td>
+                      <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                    </tr>
+                    <tr>
+                      <td>#BW221</td>
+                      <td>Swift Urban</td>
+                      <td><span class="badge text-bg-warning">Maintenance</span></td>
+                      <td>West Park</td>
+                      <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                    </tr>
+                    <tr>
+                      <td>#BW389</td>
+                      <td>Eco Trek</td>
+                      <td><span class="badge text-bg-secondary">Offline</span></td>
+                      <td>Riverside</td>
+                      <td><button class="btn btn-sm btn-outline-primary">Edit</button></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 mb-2">Usage Chart</h3>
+              <p class="text-muted mb-0">Chart integration placeholder (for future API-driven analytics).</p>
+              <div class="chart-placeholder mt-3">Chart Area</div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

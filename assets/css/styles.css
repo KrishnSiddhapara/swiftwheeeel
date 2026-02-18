@@ -1,0 +1,134 @@
+:root {
+  --sw-primary: #0d6efd;
+  --sw-secondary: #198754;
+  --sw-accent: #fd7e14;
+  --sw-bg: #f8f9fa;
+  --sw-heading: 'Poppins', sans-serif;
+  --sw-body: 'Open Sans', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--sw-body);
+  background-color: #fff;
+  color: #212529;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+  font-family: var(--sw-heading);
+}
+
+.py-lg-6 {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.hero-section {
+  background: linear-gradient(130deg, rgba(13, 110, 253, 0.08), rgba(25, 135, 84, 0.08));
+}
+
+.hero-card,
+.info-card,
+.feature-card,
+.benefit-card,
+.auth-card,
+.bike-card,
+.booking-summary {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.info-card:hover,
+.feature-card:hover,
+.benefit-card:hover,
+.auth-card:hover,
+.bike-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+.icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(13, 110, 253, 0.1);
+  color: var(--sw-primary);
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+}
+
+.btn-accent {
+  background-color: var(--sw-accent);
+  border-color: var(--sw-accent);
+  color: #fff;
+}
+
+.btn-accent:hover {
+  background-color: #e86d00;
+  border-color: #e86d00;
+  color: #fff;
+}
+
+.benefit-card {
+  background-color: #fff;
+  border: 1px solid #e9ecef;
+}
+
+.auth-page {
+  background: linear-gradient(145deg, #f8fbff, #edf7f2);
+}
+
+.auth-card {
+  max-width: 480px;
+  width: 100%;
+}
+
+.bike-card img {
+  height: 210px;
+  object-fit: cover;
+}
+
+.dashboard-sidebar {
+  background: linear-gradient(180deg, #0d6efd, #0a58ca);
+}
+
+.dashboard-sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.dashboard-sidebar .nav-link:hover,
+.dashboard-sidebar .nav-link.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.chart-placeholder {
+  height: 240px;
+  border: 2px dashed #ced4da;
+  border-radius: 0.75rem;
+  display: grid;
+  place-items: center;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+  .hero-section .display-5 {
+    font-size: 2rem;
+  }
+
+  .dashboard-sidebar {
+    min-height: auto;
+  }
+}
